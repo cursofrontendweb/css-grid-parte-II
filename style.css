@@ -1,0 +1,33 @@
+html,body{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color:blueviolet;   
+}
+
+
+.container
+{
+    display: grid;
+    height: 100%;
+    width: 100%;
+    grid-template-columns: repeat(2,200px);
+    grid-template-rows: repeat(3,200px);
+    gap: 2rem;
+
+ justify-content: center;
+ align-content: center;
+border: 2px solid red;
+/* justify-items:  end; */
+
+ align-items: center;
+
+}
+.item{
+
+   border: epx solid darkblue;
+  
+  background-color: aqua;
+  border: 2px solid red;
+}
